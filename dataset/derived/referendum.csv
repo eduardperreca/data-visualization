@@ -1,0 +1,67 @@
+date,NUM_REFERENDUM,QUESITO,ELETTORI,VOTANTI,AFFLUENZA,SI_PCT,QUORUM
+1974-05-12,1,DIVORZIO,37502906,33030046,88.07,40.74,True
+1978-06-11,1,Ordine pubblico,41112812,33465014,81.4,23.33,True
+1978-06-11,2,Finanziamento pubblico dei partiti,41104451,33456599,81.39,43.73,True
+1981-05-17,1,Ordine pubblico,43032491,34240410,79.57,14.8,True
+1981-05-17,2,Ergastolo,43032491,34244250,79.58,22.65,True
+1981-05-17,3,Porto d'armi,43032491,34241450,79.57,13.96,True
+1981-05-17,4,Interruzione gravidanza (Proposta radicale),43032491,34240842,79.57,11.5,True
+1981-05-17,5,Interruzione gravidanza (Proposta Movimento per la vita),43032491,34246741,79.58,32.09,True
+1985-06-09,1,Indennita' di contingenza,44904290,34959404,77.85,45.68,True
+1987-11-08,1,Responsabilita' civile del giudice,45870931,29866249,65.11,80.21,True
+1987-11-08,2,Commissione inquirente,45870931,29875246,65.13,85.04,True
+1987-11-08,3,Localizzazione centrali nucleari,45870931,29862376,65.1,80.57,True
+1987-11-08,4,Contributi enti locali,45870931,29871570,65.12,79.71,True
+1987-11-08,5,Divieto partecipazione dell'ENEL a impianti nucleari all'estero,45870931,29866307,65.11,71.86,True
+1989-06-18,1,REFERENDUM CONSULTIVO. Conferimento del mandato costituente al Parlamento Europeo,46552411,37388250,80.31,88.03,True
+1990-06-03,1,Disciplina della caccia,47235285,20482359,43.36,92.2,False
+1990-06-03,2,Accesso dei cacciatori a fondi privati,47235285,20274101,42.92,92.28,False
+1990-06-03,3,Uso dei pesticidi,47235285,20364370,43.11,93.51,False
+1991-06-09,1,Riduzione preferenze Camera dei Deputati,47377843,29609635,62.5,95.57,True
+1993-04-18,1,Competenze USL,47944224,36846083,76.85,82.57,True
+1993-04-18,2,Stupefacenti e sostanze  psicotrope,47944224,36542388,76.22,55.36,True
+1993-04-18,3,Finanziamento pubblico dei partiti,47944224,36869552,76.9,90.25,True
+1993-04-18,4,Casse Risparmio e Monti Pieta',47944224,36856588,76.87,89.81,True
+1993-04-18,5,Ministero delle partecipazioni statali,47944224,36847787,76.86,90.11,True
+1993-04-18,6,Elezione Senato della Repubblica,47944224,36921999,77.01,82.75,True
+1993-04-18,7,Ministero agricoltura e foreste,47944224,36869767,76.9,70.23,True
+1993-04-18,8,Ministero turismo e spettacolo,47944224,36864301,76.89,82.28,True
+1995-06-11,1,Rappresentanze sindacali (richiesta massimale),48458754,27730224,57.22,49.97,True
+1995-06-11,2,Rappresentanze sindacali (richiesta minimale),48458754,27702339,57.17,62.14,True
+1995-06-11,3,Contrattazione pubblico impiego,48458754,27795464,57.36,64.68,True
+1995-06-11,4,Soggiorno cautelare,48458754,27740783,57.25,63.68,True
+1995-06-11,5,Privatizzazione RAI,48458754,27807196,57.38,54.9,True
+1995-06-11,6,Autorizzazione al commercio,48458754,27739462,57.24,35.63,True
+1995-06-11,7,Trattenute contributi sindacali,48458754,27753466,57.27,56.24,True
+1995-06-11,8,Legge elettorale comuni,48458754,27814402,57.4,49.4,True
+1995-06-11,9,Orari esercizi commerciali,48458754,27788647,57.34,37.4,True
+1995-06-11,A,Concessioni televisive nazionali,48458754,28133946,58.06,43.07,True
+1995-06-11,D,Interruzioni pubblicitarie,48458754,28164078,58.12,44.34,True
+1995-06-11,E,Raccolta pubblicita' radiotelevisiva,48458754,28139312,58.07,43.59,True
+1999-04-18,1,Elezione Camera Deputati (abolizione del voto di lista),49309060,24447473,49.58,91.52,False
+2000-05-21,1,Rimborso spese per consultazioni elettorali e referendarie,49067694,15796834,32.19,71.06,False
+2000-05-21,2,Elezione Camera dei Deputati (abolizione del voto di lista),49067694,15918748,32.44,82.02,False
+2000-05-21,3,Elezione del Consiglio Superiore della Magistratura,49067694,15634781,31.86,70.57,False
+2000-05-21,4,Ordinamento giudiziario,49067694,15681225,31.96,69.0,False
+2000-05-21,5,Incarichi extragiudiziari dei magistrati,49067694,15696528,31.99,75.22,False
+2000-05-21,6,Licenziamenti,49067694,15953385,32.51,33.36,False
+2000-05-21,7,Trattenute associative e sindacali tramite gli enti previdenziali,49067694,15800947,32.2,61.82,False
+2001-10-07,1,REFERENDUM COSTITUZIONALE. Modifica al titolo V della parte seconda della Costituzione,49462222,16843420,34.05,64.21,
+2003-06-15,1,Reintegrazione dei lavoratori illegittimamente licenziati,47115133,12183735,25.86,87.35,False
+2003-06-15,2,Servitu' coattiva di elettrodotto,47115133,12196401,25.89,86.25,False
+2005-06-12,1,PROCREAZIONE MEDICALMENTE ASSISTITA. Limite alla ricerca clinica e sperimentale sugli embrioni. Abrogazione parziale.,46920894,12191615,25.98,89.17,False
+2005-06-12,2,PROCREAZIONE MEDICALMENTE ASSISTITA. Norme sui limiti all'accesso. Abrogazione parziale,46920894,12193438,25.99,89.88,False
+2005-06-12,3,"PROCREAZIONE MEDICALMENTE ASSISTITA. Norme sulle finalita', sui diritti dei soggetti coinvolti e sui limiti all'accesso. Abrogazione parziale",46920894,12190010,25.98,88.8,False
+2005-06-12,4,PROCREAZIONE MEDICALMENTE ASSISTITA. Divieto di fecondazione eterologa. Abrogazione parziale,46920894,12181311,25.96,78.16,False
+2006-06-25,1,REFERENDUM COSTITUZIONALE. Approvazione legge di modifica alla parte seconda della Costituzione,47120776,25371792,53.84,38.36,
+2009-06-21,1,Elezione della Camera dei Deputati. Abrogazione della possibilita' di collegamento tra liste e di attribuzione del premio di maggioranza ad una coalizione di liste,47196282,11099260,23.52,78.11,False
+2009-06-21,2,Elezione del Senato della Repubblica. Abrogazione della possibilita' di collegamento tra liste e di attribuzione del premio di maggioranza ad una coalizione di liste,47196282,11098290,23.52,78.16,False
+2009-06-21,3,Elezione della Camera dei Deputati. Abrogazione della possibilita' per uno stesso candidato di presentare la propria candidatura in piu' di una circoscrizione,47196282,11360482,24.07,87.85,False
+2011-06-12,1,Modalita' di affidamento e gestione dei servizi pubblici locali di rilevanza economica - Abrogazione,47117456,26876191,57.04,95.84,True
+2011-06-12,2,Determinazione della tariffa del servizio idrico integrato in base all'adeguata remunerazione del capitale investito - Abrogazione parziale di norma,47117456,26880782,57.05,96.32,True
+2011-06-12,3,Abrogazione delle nuove norme che consentono la produzione nel territorio di energia elettrica nucleare,47117456,26862995,57.01,94.75,True
+2011-06-12,4,"Abrogazione di norme della legge 7 aprile 2010, n.51, in materia di legittimo impedimento del Presidente del Consiglio dei Ministri e dei Ministri a comparire in udienza penale, quale risultante a seguito della sentenza n.23 del 2011 della Corte Costituzi",47117456,26858980,57.0,95.15,True
+2016-04-17,1,DURATA TRIVELLAZIONI IN MARE,46730317,15026940,32.16,86.44,False
+2016-12-04,1,PER L'APPROVAZIONE DELLA LEGGE DI RIFORMA COSTITUZIONALE,46720943,31997916,68.49,40.04,
+2020-09-20,1,Referendum Costituzionale - riduzione del numero dei parlamentari,46418677,24993015,53.84,69.64,
+2022-06-12,1,Referendum giustizia n. 1,46174268,9670095,20.94,,False

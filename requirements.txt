@@ -1,0 +1,9 @@
+pandas>=2.0
+matplotlib>=3.7
+plotly>=5.0
+pytest
+
+# optional, only for src/text.py
+# wordcloud nltk            -> wordclouds
+# googletrans text2emotion  -> emotions
+# snscrape                  -> scrape (no longer works against Twitter/X)
